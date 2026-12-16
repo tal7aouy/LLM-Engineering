@@ -919,6 +919,7 @@ examples in this repo.
 | E2B               | Cloud code sandbox               | https://e2b.dev                   |
 | Daytona           | Dev environment sandbox          | https://www.daytona.io            |
 | Modal             | Serverless code execution        | https://modal.com                 |
+| TestMu Embody     | Real phones and desktops for agents | https://www.testmuai.com/embody/ |
 
 ### 🔐 Safety note
 
